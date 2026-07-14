@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SCP Foundation | Secure. Contain. Protect.</title>
+    <meta
+      name="description"
+      content="A cinematic single-page SCP Foundation concept site with anomaly case files, containment status, and site command modules."
+    />
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-B10KPYX4HM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-B10KPYX4HM');
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar" data-glass>
+        <a class="brand" href="#command" aria-label="SCP Foundation home">
+          <img src="assets/containment-seal.svg" alt="" />
+          <span>
+            <strong>SCP Foundation</strong>
+            <small>Secure. Contain. Protect.</small>
+          </span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="#command">Command</a>
+          <a href="#cases">Case Files</a>
+          <a href="#protocols">Protocols</a>
+          <a href="#incidents">Incidents</a>
+        </nav>
+
+        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </header>
+
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#command">Command</a>
+        <a href="#cases">Case Files</a>
+        <a href="#protocols">Protocols</a>
+        <a href="#incidents">Incidents</a>
+      </nav>
+
+      <main>
+        <section class="hero" id="command" aria-labelledby="hero-title">
+          <div class="hero-art" aria-hidden="true">
+            <div class="facility">
+              <span class="scanline"></span>
+              <span class="door door-left"></span>
+              <span class="door door-right"></span>
+              <span class="warning warning-a"></span>
+              <span class="warning warning-b"></span>
+              <span class="floor-grid"></span>
+            </div>
+          </div>
+
+          <div class="hero-content">
+            <p class="eyebrow">Level 4 Clearance Required</p>
+            <h1 id="hero-title">Containment is not victory. It is delay.</h1>
+            <p class="hero-copy">
+              Monitor active anomalies, review breach conditions, and authorize response teams before the
+              incident spreads beyond Site-19 control.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#cases">Review Case Files</a>
+              <a class="button secondary" href="#incidents">Open Incident Log</a>
+            </div>
+          </div>
+
+          <aside class="status-panel" aria-label="Site status">
+            <div>
+              <span>Site Integrity</span>
+              <strong>87%</strong>
+            </div>
+            <div>
+              <span>Active Breaches</span>
+              <strong>03</strong>
+            </div>
+            <div>
+              <span>MTF Units</span>
+              <strong>12</strong>
+            </div>
+          </aside>
+        </section>
+
+        <section class="command-strip" aria-label="Foundation command metrics">
+          <article>
+            <span class="metric">200+</span>
+            <p>Archived anomaly records staged for tactical deployment.</p>
+          </article>
+          <article>
+            <span class="metric">10-20</span>
+            <p>Concurrent delayed incidents supported by the planned match queue.</p>
+          </article>
+          <article>
+            <span class="metric">2</span>
+            <p>Multiplayer modes: live breach response and delayed incident turns.</p>
+          </article>
+        </section>
+
+        <section class="section" id="cases" aria-labelledby="cases-title">
+          <div class="section-heading">
+            <p class="eyebrow">Restricted Archives</p>
+            <h2 id="cases-title">Priority Anomaly Files</h2>
+          </div>
+
+          <div class="case-grid">
+            <article class="case-card">
+              <div class="case-code">SCP-173</div>
+              <h3>The Sculpture</h3>
+              <p>Extreme close-range pressure. Immobilize with visual contact or lose board control fast.</p>
+              <dl>
+                <div><dt>Class</dt><dd>Euclid</dd></div>
+                <div><dt>Role</dt><dd>Lockdown</dd></div>
+              </dl>
+            </article>
+
+            <article class="case-card">
+              <div class="case-code">SCP-096</div>
+              <h3>The Shy Guy</h3>
+              <p>Passive until provoked. Once triggered, pursuit behavior overwhelms exposed targets.</p>
+              <dl>
+                <div><dt>Class</dt><dd>Euclid</dd></div>
+                <div><dt>Role</dt><dd>Pursuit</dd></div>
+              </dl>
+            </article>
+
+            <article class="case-card">
+              <div class="case-code">SCP-049</div>
+              <h3>The Plague Doctor</h3>
+              <p>Debuffs organic units and turns failed containment into escalating biological risk.</p>
+              <dl>
+                <div><dt>Class</dt><dd>Euclid</dd></div>
+                <div><dt>Role</dt><dd>Attrition</dd></div>
+              </dl>
+            </article>
+
+            <article class="case-card">
+              <div class="case-code">SCP-106</div>
+              <h3>The Old Man</h3>
+              <p>Ignores standard barriers, corrupts tiles, and displaces enemies through pocket-space breaches.</p>
+              <dl>
+                <div><dt>Class</dt><dd>Keter</dd></div>
+                <div><dt>Role</dt><dd>Disruptor</dd></div>
+              </dl>
+            </article>
+          </div>
+        </section>
+
+        <section class="mode-section" id="protocols" aria-labelledby="protocols-title">
+          <div class="section-heading">
+            <p class="eyebrow">Response Protocols</p>
+            <h2 id="protocols-title">Two Ways To Run The Breach</h2>
+          </div>
+
+          <div class="mode-grid">
+            <article class="mode-card live">
+              <span class="mode-label">Live Multiplayer</span>
+              <h3>Live Breach</h3>
+              <p>Both players are online, turns are timed, and every decision resolves inside one focused session.</p>
+              <ul>
+                <li>Timed tactical turns</li>
+                <li>Reconnect and timeout handling</li>
+                <li>Same deterministic battle engine</li>
+              </ul>
+            </article>
+
+            <article class="mode-card delayed">
+              <span class="mode-label">Delayed Multiplayer</span>
+              <h3>Open Incidents</h3>
+              <p>Run many cases at once, close the app, and return when another player submits their move.</p>
+              <ul>
+                <li>10-20 active cases</li>
+                <li>Your Turn and Waiting states</li>
+                <li>Replay log for submitted actions</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="incident-section" id="incidents" aria-labelledby="incidents-title">
+          <div class="section-heading">
+            <p class="eyebrow">Incident Queue</p>
+            <h2 id="incidents-title">Delayed Cases Awaiting Command</h2>
+          </div>
+
+          <div class="incident-board" data-glass>
+            <div class="queue-toolbar">
+              <button class="filter-button active" type="button" data-filter="all">All</button>
+              <button class="filter-button" type="button" data-filter="turn">Your Turn</button>
+              <button class="filter-button" type="button" data-filter="waiting">Waiting</button>
+            </div>
+
+            <div class="incident-list" aria-live="polite">
+              <article class="incident-card" data-state="turn">
+                <span class="state turn">Your Turn</span>
+                <h3>Case 19-A: Relay Breach</h3>
+                <p>Opponent moved SCP-939 into acoustic range. Breach Node B is contested.</p>
+                <div class="progress"><span style="width: 68%"></span></div>
+              </article>
+
+              <article class="incident-card" data-state="waiting">
+                <span class="state waiting">Waiting</span>
+                <h3>Case 22-C: Hume Collapse</h3>
+                <p>Your Scranton Anchor suppressed SCP-106. Awaiting hostile response.</p>
+                <div class="progress"><span style="width: 42%"></span></div>
+              </article>
+
+              <article class="incident-card" data-state="turn">
+                <span class="state turn">Your Turn</span>
+                <h3>Case 07-F: Visual Contact</h3>
+                <p>SCP-173 captured the eastern relay. Site Core pressure rising.</p>
+                <div class="progress"><span style="width: 81%"></span></div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>Unofficial SCP-inspired concept site. Built for prototype planning and original game direction.</p>
+        <a href="#command">Return to command</a>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

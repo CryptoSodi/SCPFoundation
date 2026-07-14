@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Original containment seal">
+  <defs>
+    <linearGradient id="sealFill" x1="22" x2="106" y1="18" y2="112" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f4f1ea"/>
+      <stop offset="1" stop-color="#a7a098"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="18" fill="#0b0d0e"/>
+  <circle cx="64" cy="64" r="48" fill="none" stroke="url(#sealFill)" stroke-width="5"/>
+  <circle cx="64" cy="64" r="18" fill="none" stroke="#d54436" stroke-width="5"/>
+  <path fill="#f4f1ea" d="M60 16h8v32h-8zM60 80h8v32h-8z"/>
+  <path fill="#f4f1ea" d="m31.6 28.7 27.8 16-4 6.9-27.8-16zM68.6 76.4l27.8 16-4 6.9-27.8-16z"/>
+  <path fill="#f4f1ea" d="m96.4 28.7 4 6.9-27.8 16-4-6.9zM59.4 76.4l4 6.9-27.8 16-4-6.9z"/>
+  <path fill="#d54436" d="M64 53 76 74H52z"/>
+</svg>
